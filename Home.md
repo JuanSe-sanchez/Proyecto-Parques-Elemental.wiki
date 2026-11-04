@@ -2,7 +2,7 @@
 
 ---
 
-## 🎮 Descripción del proyecto
+##  Descripción del proyecto
 
 **Parqués Elemental** es un videojuego interactivo de tipo parqués desarrollado en Java, con una modalidad multijugador local que permite participar de 2 a 4 jugadores.
 
@@ -12,7 +12,7 @@ El sistema cuenta con una **arquitectura en capas** que facilita la organizació
 
 ---
 
-## ⚙️ Componentes técnicos
+##  Componentes técnicos
 
 - **Lenguaje de programación:** Java.
 - **Entorno de desarrollo:** IntelliJ IDEA.
@@ -23,7 +23,7 @@ El sistema cuenta con una **arquitectura en capas** que facilita la organizació
 
 ---
 
-## 🕹️ Características principales
+##  Características principales
 
 1. Multijugador local de 2 a 4 jugadores.
 2. Dados visuales para realizar los lanzamientos.
@@ -37,7 +37,7 @@ El sistema cuenta con una **arquitectura en capas** que facilita la organizació
 
 ---
 
-## 👨‍💻 Desarrollado por
+##  Desarrollado por
 
 **Mariana Rojas y Juan Sebastián Sánchez**
 
