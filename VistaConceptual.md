@@ -1,4 +1,4 @@
-# 🏗️ Vista Conceptual - Parqués Elemental
+#  Vista Conceptual - Parqués Elemental
 
 ## 1. Introducción
 
