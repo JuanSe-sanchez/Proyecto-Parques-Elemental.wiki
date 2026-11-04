@@ -1,3 +1,11 @@
+## 1. Historias de Usuario (HU)
+
+Las historias de usuario describen las funcionalidades del sistema desde la perspectiva de las personas que utilizarán el videojuego.
+
+### HU-01: Configuración de partida
+
+**Como** jugador, quiero configurar una nueva partida seleccionando la cantidad de participantes y sus nombres, para iniciar el juego con la estructura correcta.
+
 **Criterios de aceptación:**
 
 - Dado que estoy en el menú principal.
